@@ -1,0 +1,1 @@
+This page will contain the architecture and diagrams of the project.
