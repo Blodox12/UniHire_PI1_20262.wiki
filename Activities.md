@@ -8,10 +8,23 @@
 | Sebastian Henao | Pending | shenaom9@eafit.edu.co |
 
 
+---
+
+
 # 2 - Product Vision Board
 
 
-# 3 - Requirements Specificationn 
+---
+
+# 3 - Requirements Specification
 
 | ID | Requirement | Priority |
 |----|-------------|----------|
+
+---
+
+# 4 - Requirements Prioritisation (MoSCoW)
+
+
+| ID | Functionality / Characteristic | Priority |
+|----|--------------------------------|----------|
