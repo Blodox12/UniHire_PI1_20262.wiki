@@ -272,10 +272,10 @@ Logical database requirements define the information that UniHire must store, th
 ---
  
 ## 3. Video
- 
-Add the link to the project video.
- 
 
+https://www.youtube.com/watch?v=Iu5cuEbgHBs
+
+ 
  
 # 4. Project Management
  
