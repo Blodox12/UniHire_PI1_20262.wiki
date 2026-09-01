@@ -237,7 +237,7 @@ Each functional requirement includes:
 - Main flow
 - Acceptance criteria
 - Postconditions
-*(Detail each FR — FR01 through FR23 — following this structure, as done for FR01–FR20 in the BackToYou example.)*
+
  
 ---
  
