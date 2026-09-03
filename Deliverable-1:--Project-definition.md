@@ -173,17 +173,17 @@ The functional requirements were prioritized using the MoSCoW method.
 | ID | Functional Requirement | Priority | Sprint |
 |---|---|---|---|
 | FR01 | User Registration | Must | Sprint 1 |
-| FR02 | User Login | Must | Sprint 1 |
-| FR03 | Student Profile Creation | Must | Sprint 1 |
-| FR04 | Company Profile Creation | Must | Sprint 1 |
-| FR05 | Create Job Offer | Must | Sprint 1 |
-| FR06 | Edit Job Offer | Must | Sprint 1 |
-| FR07 | Job Offer Recommendation | Must | Sprint 1 |
-| FR08 | Submit Job Application | Must | Sprint 1 |
-| FR09 | Search Job Offers | Should | Sprint 2 |
-| FR10 | Filter Job Offers | Should | Sprint 2 |
-| FR11 | Upload Resume | Should | Sprint 2 |
-| FR12 | Update Resume | Should | Sprint 2 |
+| FR02 | User Login / Authentication| Must | Sprint 1 |
+| FR03 | Student Profile Management| Must | Sprint 1 |
+| FR04 | Job Offer Management| Must | Sprint 1 |
+| FR05 | Job Search And Filtering | Must | Sprint 1 |
+| FR06 | Job Offer Details | Must | Sprint 1 |
+| FR07 | Apply to Job Offer| Must | Sprint 1 |
+| FR08 | Application Management| Must | Sprint 1 |
+| FR09 | Application Status| Should | Sprint 2 |
+| FR10 | Recommended Job Offers | Should | Sprint 2 |
+| FR11 | Access Control| Should | Sprint 2 |
+| FR12 | Job Offer History| Should | Sprint 2 |
 | FR13 | Track Application Status | Should | Sprint 2 |
 | FR14 | Review Candidate Profile | Should | Sprint 2 |
 | FR15 | Review Submitted Resume | Should | Sprint 2 |
@@ -201,19 +201,19 @@ The functional requirements were prioritized using the MoSCoW method.
 **Sprint 1 — Core Functionality**
  
 - FR01 — User Registration
-- FR02 — User Login
-- FR03 — Student Profile Creation
-- FR04 — Company Profile Creation
-- FR05 — Create Job Offer
-- FR06 — Edit Job Offer
-- FR07 — Job Offer Recommendation
-- FR08 — Submit Job Application
+- FR02 — User Login / Authentication
+- FR03 — Student Profile Management
+- FR04 — Job Offer Management
+- FR05 — Job Search And Filtering
+- FR06 — Job Offer Details
+- FR07 — Apply to Job Offer
+- FR08 — Application Management
 **Sprint 2 — Search, Applications, and Candidate Management**
  
-- FR09 — Search Job Offers
-- FR10 — Filter Job Offers
-- FR11 — Upload Resume
-- FR12 — Update Resume
+- FR09 — Application Status
+- FR10 — Recommended Job Offers
+- FR11 — Access Control
+- FR12 — Job Offer History
 - FR13 — Track Application Status
 - FR14 — Review Candidate Profile
 - FR15 — Review Submitted Resume
@@ -286,13 +286,13 @@ The UniHire project tasks and requirements are managed through GitHub Projects.
 The following **Must** requirements were assigned to Sprint 1:
  
 - FR01 — User Registration
-- FR02 — User Login
-- FR03 — Student Profile Creation
-- FR04 — Company Profile Creation
-- FR05 — Create Job Offer
-- FR06 — Edit Job Offer
-- FR07 — Job Offer Recommendation
-- FR08 — Submit Job Application
+- FR02 — User Login / Authentication
+- FR03 — Student Profile Management
+- FR04 — Job Offer Management
+- FR05 — Job Search And Filtering
+- FR06 — Job Offer Details
+- FR07 — Apply to Job Offer
+- FR08 — Application Management
 **GitHub Project link:** *To be added*
  
 ## 4.2 Weekly Meetings
