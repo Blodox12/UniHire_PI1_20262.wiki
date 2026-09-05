@@ -62,4 +62,4 @@ Repositorio: [https://github.com/Blodox12/UniHire_PI1_20262](https://github.com/
  
 ## 4. Video
  
-Video: 
+Video: https://www.youtube.com/watch?v=0pjKsBSJn2Q
