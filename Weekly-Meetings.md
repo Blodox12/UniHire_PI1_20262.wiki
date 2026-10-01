@@ -31,7 +31,7 @@
 
 ## Meeting 1
 
-**Date:** 2026-09-19 **Attendees:** Johan Peña, Mateo Gomez, Andres Giraldo, Sebastian Henao **Absent:** —
+**Date:** 2026-09-26 **Attendees:** Johan Peña, Mateo Gomez, Andres Giraldo, Sebastian Henao **Absent:** —
 
 ### Johan Peña
 
