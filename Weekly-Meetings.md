@@ -1,3 +1,34 @@
+## Retrospective - Sprint 2
+
+### Context
+
+- Migrated the application to Django, since it was originally built in a different language/framework
+- Split the application into separate apps/modules
+- Implemented the functionalities that were left pending from Sprint 1
+
+### Went Well
+
+- The migration to Django was completed successfully and the app works correctly
+- All the pending requirements from Sprint 1 were completed
+
+### Didn't Go Well / Gaps
+
+- Weekly meetings were not registered consistently
+- Tasks were not assigned properly in the backlog
+- Some errors were found in the diagrams
+- Security concerns about the app were pointed out in the feedback received
+
+### Action Items
+
+- Register every weekly meeting in the wiki
+- Assign each task in the backlog to a specific member as soon as it is created
+- Review and correct the diagrams so they match the current state of the app
+- Work on the improvements to the app suggested in the feedback received
+
+
+
+
+
 ## Meeting 1
 
 **Date:** 2026-09-19 **Attendees:** Johan Peña, Mateo Gomez, Andres Giraldo, Sebastian Henao **Absent:** —
