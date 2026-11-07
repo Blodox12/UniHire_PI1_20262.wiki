@@ -94,38 +94,42 @@ Because the availability depends on the lab session, the screenshots above are p
  
 ## 2.1. Deployment View
  
-> **TBD:** Deployment Diagram (UML) of the application deployed on AWS
- 
+<img width="1452" height="902" alt="Diagramas Unihire-Deployment Diagram drawio" src="https://github.com/user-attachments/assets/35fe3110-f159-47bc-ac2d-c61be1c890ff" />
 
- 
-![Deployment diagram](images/deployment-diagram.png)
  
 ## 2.2. Implementation View
  
-> **TBD:** Component Diagram (UML). 
+<img width="1782" height="852" alt="Diagramas Unihire-Component Diagram drawio" src="https://github.com/user-attachments/assets/fce4b611-4f65-47c6-8449-a95a6f817989" />
 
-
-![Component diagram](images/component-diagram.png)
  
 ## 2.3. Data Model
  
+<img width="1742" height="882" alt="Diagramas Unihire-Data Model drawio" src="https://github.com/user-attachments/assets/ad72cb42-fcc5-476c-b641-1e00eac22f3f" />
+
  
-![Data model](images/data-model.png)
+
  
 ---
  
 # 3. Usability analysis
  
-> **TBD:** Describe the usability validation activities conducted with potential users (who took part, which tasks they performed, how many people, and when).
+Each improvement in the table below is implemented in the application (see the requirement details in section 7.1).
  
 | Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
 |---|---|---|
-| TBD | TBD | TBD |
-| TBD | TBD | TBD |
-| TBD | TBD | TBD |
-| TBD | TBD | TBD |
+| Users who forgot their password had no way to get back into their account. | High | Password reset flow by email (request, link with token, new password, confirmation). |
+| Students did not know whether a company had responded to their application and had to check each one manually. | High | Application history shown as a timeline with Pending / Accepted / Rejected statuses, a "NEW" badge and a counter on the dashboard tabs. |
+| Students applied without a resume, so companies had nothing to evaluate. | High | Resume upload (PDF only, up to 5 MB), a warning with a direct link when applying without one, and a saved copy of the resume with each application. |
+| Students could not tell which offers fit their profile. | Medium | Recommendations ranked by skill match, showing the percentage and the number of matching skills. |
+| Companies with many applicants struggled to find a specific candidate. | Medium | Applicant filters by job and by status. |
+| Rejected or accepted students received no explanation. | Medium | Optional message from the company together with the final decision, shown to the student. |
+| Users did not remember whether they had registered with their email or a username. | Medium | Login accepts either email or username (case-insensitive). |
+| Broken links or forbidden pages showed technical errors that confused users. | Low | Custom 403, 404 and 500 pages consistent with the site design and a way back to navigation. |
+ 
+The custom error pages are only displayed when `DEBUG = False` (see limitation T9 in section 6.1).
  
 ---
+
  
 # 4. Repository
  
@@ -159,21 +163,11 @@ The application opens at http://localhost:8000/.
 ---
  
 # 5. Executive Project Infographic
- 
-> **TBD:** One-page infographic. 
- 
-![Executive project infographic](images/infographic.png)
- 
-| Required content | Status |
-|---|---|
-| 1. Project Overview (project name, team members, Product Owner / Client) | TBD |
-| 2. Problem Statement (maximum 50 words) | TBD |
-| 3. Proposed Solution (maximum 100 words) | TBD |
-| 4. System Snapshot (at least one screenshot of the main functionality) | TBD |
-| 5. Implemented Features (icons, diagrams or short descriptions) | TBD |
-| 6. Technology Stack | TBD |
-| 7. Project Links (repository and deployed application) | TBD |
- 
+  
+
+[UniHire Infografía Ejecutiva.pdf](https://github.com/user-attachments/files/34510348/UniHire.Infografia.Ejecutiva.pdf)
+
+
 ---
  
 # 6. Limitations and Future Work
@@ -566,9 +560,10 @@ The Sprint 2 retrospective is on the [Weekly Meetings](https://github.com/Blodox
 - Committing without a configured identity: 5 commits appear as "unknown", and some members appear under two names, so contributions are harder to see.
 - Leaving merged branches open: all 9 additional branches are already merged into main.
 - Concentrating work on the last days before a delivery: for example, the Django migration and several features were committed on 2026-09-03, the day before the Deliverable 2 wiki update.
+
 ### Sprint 4 Retrospective
  
-Record this after the Sprint Review.
+
  
 **What should we continue to do? (best practices)**
  
@@ -581,23 +576,4 @@ Record this after the Sprint Review.
 - TBD
 ---
  
-# 8. Sprint Review
- 
-> **Note:** The review is made during class time.
- 
-## 8.1. Pitch
- 
-> **TBD:** Pitch from a single team member. Presenter: TBD. The current pitch is on the [Pitch](https://github.com/Blodox12/UniHire_PI1_20262/wiki/Pitch) wiki page.
- 
-## 8.2. Demo of functionality
- 
-> **TBD:** Demo by member of the most representative functionality, on the deployed application. Present the requirements developed in this Sprint that have the greatest value for the final product.
- 
-| Member | Functionality to present | Requirement |
-|---|---|---|
-| TBD | TBD | TBD |
-| TBD | TBD | TBD |
-| TBD | TBD | TBD |
-| TBD | TBD | TBD |
- 
-**Deployed application:** TBD (enter the URL on the day of the review, because the public IP changes every time the instance is restarted).
+
